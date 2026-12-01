@@ -61,6 +61,9 @@ I don't just build chatbots or AI copilots. **I build complete products.** From 
 
 <!-- RECENT_REPOS_START -->
 <p align="center">
+  <a href="https://github.com/RiteshGenAI/porin_agent">
+    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=RiteshGenAI&repo=porin_agent&theme=calm" height="120" />
+  </a>
   <a href="https://github.com/RiteshGenAI/Sentinel">
     <img src="https://gh-readme-stats.vercel.app/api/pin/?username=RiteshGenAI&repo=Sentinel&theme=calm" height="120" />
   </a>
@@ -69,9 +72,6 @@ I don't just build chatbots or AI copilots. **I build complete products.** From 
   </a>
   <a href="https://github.com/RiteshGenAI/CodeGenie">
     <img src="https://gh-readme-stats.vercel.app/api/pin/?username=RiteshGenAI&repo=CodeGenie&theme=calm" height="120" />
-  </a>
-  <a href="https://github.com/RiteshGenAI/openai_whisper_transcribe_yt_videos">
-    <img src="https://gh-readme-stats.vercel.app/api/pin/?username=RiteshGenAI&repo=openai_whisper_transcribe_yt_videos&theme=calm" height="120" />
   </a>
 </p>
 <!-- RECENT_REPOS_END -->
@@ -94,7 +94,7 @@ I don't just build chatbots or AI copilots. **I build complete products.** From 
 
 <!-- STREAK_START -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RiteshGenAI&theme=calm&1795999050" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=RiteshGenAI&theme=calm&1796114378" alt="GitHub Streak" />
 </p>
 <!-- STREAK_END -->
 
